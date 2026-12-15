@@ -42,6 +42,10 @@
       text-align: center;
     }
 
+    .content-column {
+      max-width: 720px;
+    }
+
     pre {
       color: var(--bs-code-color);
     }
@@ -55,7 +59,7 @@
         <img alt="Mario Sanchez Carrion profile picture" class="img-fluid mb-4"
           src="https://mariosanchez.org/img/msc-li.jpg" style="border-radius: 50%;" width="125" height="125">
       </div>
-      <div class="col-md-6 gx-5">
+      <div class="col-md-9 gx-5 content-column">
         <div class="row mb-4">
           <div class="col">
             <h2 style="font-weight: 600">Mario Sanchez Carrion</h2>
@@ -159,7 +163,7 @@
 </span></span></code></pre></div><p>I placed the pictures in my <code>img</code> folder and then created a <a href="https://mariosanchez.org/pix.json">JSON file</a> with the url and description of each picture. Every time I want to add a picture to the gallery, I add a new member at the top of the object.</p>
 <p>Finally, I created the following <a href="https://mariosanchez.org/js/pix.js">JavaScript script</a> that renders the images in the gallery. The script uses the <code>fetch()</code> method to pull the information from the JSON file and then parses it to convert it into a JavaScript object (in this case an array). It then maps over the array and builds the HTML elements that hold the gallery and the pictures. Once the map function is done, the HTML is placed in the proper place in the photos HTML template via the <code>document.getElementById()</code> method.</p>
 <p>By using a small script we avoid having to hard code the HTML page every time we want to add a picture.</p>
-<p>To see the gallery in action click <a href="/photos">here</a>.</p>
+<p>To see the gallery in action click <a href="/photos/">here</a>.</p>
    
 
 
