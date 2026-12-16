@@ -18,7 +18,7 @@
 				<link>https://mariosanchez.org/blog/sincos/</link>
 				<pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
 				<guid>https://mariosanchez.org/blog/sincos/</guid>
-				<description>&lt;hr /&gt;&#xA;&lt;p&gt;One of the most important concepts in trigonometry is how do functions like &lt;strong&gt;sine&lt;/strong&gt; and &lt;strong&gt;cosine&lt;/strong&gt; behave in the &lt;strong&gt;Unit Circle&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Basically, if you have a circle or Radius = 1, and you have a point moving around the circle, sine is defined as the vertical distance between that point and the X axis, while cosine is defined as the horizontal distance between that point and the Y axis (if the horizontal distance lies to the left of the Y axis, or the vertical distance lies below the X axis, they are considered negative).&lt;/p&gt;</description>
+				<description>&lt;hr /&gt;&#xA;&lt;p&gt;One of the most important concepts in trigonometry is how do functions like &lt;strong&gt;Sine&lt;/strong&gt; and &lt;strong&gt;Cosine&lt;/strong&gt; behave in the &lt;strong&gt;unit circle&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Basically, if you have a circle or &lt;strong&gt;radius = 1&lt;/strong&gt;, and you have a point moving around the circle, Sine is defined as the vertical distance between that point and the X axis, while Cosine is defined as the horizontal distance between that point and the Y axis (if the horizontal distance lies to the left of the Y axis, or the vertical distance lies below the X axis, they are considered negative).&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Plotting Bird Observations on a Map with R</title>
